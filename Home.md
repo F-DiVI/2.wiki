@@ -33,7 +33,7 @@ and Cycling. </td>
     <td>Sunil Patil</td>
     <td>Playing Cricket and
 Drawing</td>
-    <td>India</td>
+    <td>Indi</td>
   </tr>
  <tr>
     <td>{4}</td>
